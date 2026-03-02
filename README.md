@@ -39,7 +39,7 @@ Phone number:
 - Login page with validation
 - Protected routes
 - API integration (JSONPlaceholder)
-- Dynamic search
-- Detail page
+- Dynamic search functionality
+- Detail page view
 - Loading and error handling states
 - Dark mode toggle
