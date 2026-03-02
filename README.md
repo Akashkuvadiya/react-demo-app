@@ -1,16 +1,45 @@
-# React + Vite
+# React Demo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based demo application implementing authentication, protected routing, REST API integration, and unit testing.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Setup Instructions
 
-## React Compiler
+1. Install dependencies:
+   npm install
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. Start development server:
+   npm run dev
 
-## Expanding the ESLint configuration
+3. Run tests:
+   npm test
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Valid Login (Mock Authentication)
+
+Phone number:
++254712345678
+
+---
+
+## Tech Stack
+
+- React (Vite)
+- React Router
+- Material UI
+- Axios
+- Jest + React Testing Library
+
+---
+
+## Features
+
+- Login page with validation
+- Protected routes
+- API integration (JSONPlaceholder)
+- Dynamic search
+- Detail page
+- Loading and error handling states
+- Dark mode toggle
